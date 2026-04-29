@@ -3,6 +3,7 @@
 1. Улегина Полина Владимировна
 ## Документация к проекту
 ### Структура Git
+![alt](https://github.com/polinaule/TaMP_proj_15/blob/fcdca001cad67ed94cae95f0a2b0bfccdfb6e8b7/GitDiagram.drawio.png)
 Основные ветки:
 | Ветка | Назначение |
 |-------|------------|
