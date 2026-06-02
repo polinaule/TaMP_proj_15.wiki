@@ -23,6 +23,7 @@
 ***
 
 ### Диаграмма классов для сервера
+![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UML_Server.png)
 ### Диаграмма классов для клиента
 ### Use-case диаграмма
 ### Doxigen
@@ -89,3 +90,4 @@
     * Собран образ crypto-server: docker build -t crypto-server .
     * Запуск контейнера: docker run -p 12345:12345 crypto-server
     * Проверена работоспособность: клиент на хосте успешно подключается к серверу в контейнере.
+* Создана диаграмма классов сервера в программе drawio.
