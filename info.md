@@ -25,6 +25,7 @@
 ### Диаграмма классов для сервера
 ![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UML_Server.png)
 ### Диаграмма классов для клиента
+![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UML_Client.png)
 ### Use-case диаграмма
 ### Doxigen
 ### Docker
