@@ -27,6 +27,7 @@
 ### Диаграмма классов для клиента
 ![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UML_Client.png)
 ### Use-case диаграмма
+![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UseCaseDiagram.jpg)
 ### Doxigen
 ### Docker
 ### Стратегия тестирования
@@ -93,3 +94,4 @@
     * Проверена работоспособность: клиент на хосте успешно подключается к серверу в контейнере.
 * Создана диаграмма классов сервера в программе drawio.
 * Создана диаграмма классов клиента в программе drawio.
+* Создана Use-case диаграмма в программа StarUML.
