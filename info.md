@@ -28,8 +28,8 @@
 ![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UML_Client.png)
 ### Use-case диаграмма
 ![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/UseCaseDiagram.jpg)
-### Doxigen
-### Docker
+### Doxygen
+![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/doxygen.png)
 ### Стратегия тестирования
 ### Спецификация требований
 ### TestCase
@@ -95,3 +95,6 @@
 * Создана диаграмма классов сервера в программе drawio.
 * Создана диаграмма классов клиента в программе drawio.
 * Создана Use-case диаграмма в программа StarUML.
+* Создана Doxygen документация:
+    * Создан конфигурационный файл "Doxyfile"
+    * Сгенерирована HTML-документация, доступная по пути main/docs/doxygen/html/index.html
