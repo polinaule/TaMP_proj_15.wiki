@@ -32,6 +32,7 @@
 ![alt](https://github.com/polinaule/TaMP_proj_15/blob/docs/doxygen.png)
 ### Стратегия тестирования
 ### Спецификация требований
+[файл для скачивания](https://github.com/polinaule/TaMP_proj_15/blob/docs/requirements_specification.docx)
 ### TestCase
 ## Ход работы
 * Создание и организация репозитория на GitHub
@@ -98,3 +99,4 @@
 * Создана Doxygen документация:
     * Создан конфигурационный файл "Doxyfile"
     * Сгенерирована HTML-документация, доступная по пути main/docs/doxygen/html/index.html
+* Создана спецификация требований. Файл размещен в ветке docs.
